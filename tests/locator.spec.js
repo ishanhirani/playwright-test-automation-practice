@@ -132,6 +132,7 @@ test.describe('Locator Tests', () => {
         for (let i = 0; i < headerCount; i++) {
             console.log(`Header ${i + 1} text:`, await tableHeaders.nth(i).textContent());
         }
+        
 
 
         const tableRows = page.locator('//table[@class="table legacy-table"]//tbody/tr');
